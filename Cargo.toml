@@ -1,0 +1,9 @@
+[package]
+name = "bulletbot-kit"
+version = "0.1.0"
+edition = "2021"
+description = "Educational, std-only, checked-integer paper-trading spot simulation (BulletBot Kit)"
+license = "MIT"
+publish = false
+
+[dependencies]

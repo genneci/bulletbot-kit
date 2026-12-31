@@ -1,0 +1,9 @@
+/target/
+/.env
+/.env.*
+*.pem
+*.key
+*.log
+/local-data/
+/local-replays/
+/.DS_Store
